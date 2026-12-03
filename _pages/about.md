@@ -23,18 +23,18 @@ latest_posts:
 
 Hi! My name is **Jiahao (Ethan) Tian**. I am an undergraduate student majoring in **Statistics** at the [School of Mathematical Sciences](http://www.math.zju.edu.cn), **Zhejiang University**.
 
-My research interests center on **high-dimensional statistical inference** and **uncertainty quantification**. I am particularly interested in developing reliable statistical methods for **modern data settings** involving high dimensionality, heavy-tailed distributions, model misspecification, and distribution shift. I am also interested in using **mathematical tools** to understand statistical phenomena and in connecting statistical theory with practical computation through **optimization**. Beyond methodological and theoretical questions, I also care about translating statistical methods into practical applications, particularly in **biomedical data analysis**.
+My research interests center on **uncertainty quantification**, **statistical inference**, and **statistical machine learning**. I am particularly interested in developing reliable statistical methods for **modern data settings** involving high dimensionality, heavy-tailed distributions, model misspecification, distribution shift, and adaptive decision-making. I enjoy using **mathematical tools** to understand statistical phenomena and connecting statistical theory with practical computation through **optimization**. Beyond methodological and theoretical questions, I am also interested in applications of statistical methods to **biomedical data analysis** and **artificial intelligence**.
 
 ## Research Interests
 
+- Uncertainty quantification and conformal prediction
 - High-dimensional statistical inference and multiple testing
-- Uncertainty quantification and statistical prediction
-- Robust inference under model misspecification and distribution shift
-- Optimization and statistical learning
+- Sequential inference and adaptive decision-making
+- Transfer learning and distributional robustness
 
 ## Honors & Awards
 
-- **2026** — National Scholarship in China
+- **2026** — National Scholarship, China
 
 <style>
 .social .contact-icons {
