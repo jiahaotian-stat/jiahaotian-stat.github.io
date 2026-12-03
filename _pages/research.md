@@ -28,3 +28,13 @@ This project studies reliable uncertainty quantification under covariate shift t
 - **Keywords:** High-Dimensional Inference · Multiple Testing · Model-X Knockoffs · Heavy-Tailed Distributions
 
 This project studies robust high-dimensional variable selection using multiple knockoffs, with a focus on false discovery control under heavy-tailed distributions and model misspecification.
+
+---
+
+### Sequential Inference for Stopping LLM Agents
+
+- **Advisor:** [Prof. Zhiyu Zhang](https://zhiyuzz.github.io/), Zhejiang University
+- **Period:** Oct. 2026 – Present
+- **Keywords:** Sequential Inference · Anytime-Valid Inference · E-processes · LLM Agents
+
+This project studies statistically principled stopping decisions for open-ended LLM agent tasks through sequential hypothesis testing. The work develops action-aware e-processes based on verifier feedback to enable anytime-valid stopping under adaptive action selection.
